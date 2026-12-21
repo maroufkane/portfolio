@@ -18,67 +18,71 @@
 
 <body>
 
+  <div id="site-loader" aria-label="Chargement">
+    <div class="loader-wordmark">MK<span></span></div>
+  </div>
+
   <!-- ── Navigation ── -->
-  <nav id="navbar">
+  <header id="navbar">
     <div class="nav-inner">
-      <a href="#hero" class="nav-logo">MK</a>
-      <ul class="nav-links">
-        <li><a href="#about">À propos</a></li>
-        <li><a href="#experience">Expériences</a></li>
-        <li><a href="#skills">Compétences</a></li>
-        <li><a href="#education">Formation</a></li>
-        <li><a href="#engagement">Engagement</a></li>
-      </ul>
-      <a href="#" class="btn-contact secure-email" data-contact="maroufkane" data-domain="gmail.com">Me contacter</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
+      <a href="#hero" class="nav-logo">MK<span></span></a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#hero" class="active">Accueil</a>
+        <a href="#about">À propos</a>
+        <a href="#experience">Expériences</a>
+        <a href="#skills">Compétences</a>
+        <a href="#education">Formation</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" class="nav-social secure-email" data-contact="maroufkane" data-domain="gmail.com" aria-label="Envoyer un e-mail">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/marouf-kane" class="nav-social" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span>
       </button>
     </div>
-  </nav>
+  </header>
 
   <!-- ── Hero ── -->
   <section id="hero">
-    <canvas id="hero-canvas"></canvas>
-    <div class="hero-content">
-      <div class="hero-badge reveal">AgroParisTech · Université Paris-Saclay</div>
-      <h1 class="hero-title reveal">
-        <span class="line">Marouf</span>
-        <span class="line accent">Kane</span>
+    <div class="hero-shell">
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-title-line">Explore mon</span>
+        <span class="hero-title-line hero-title-metal">portfolio</span>
       </h1>
-      <p class="hero-subtitle reveal">
-        Étudiant en Nutrition &amp; Sciences des Aliments
-        <br />AgroParisTech · Université Paris-Saclay
-      </p>
-      <div class="hero-cta reveal">
-        <a href="#experience" class="btn-primary">Voir mon parcours</a>
-        <a href="#" class="btn-outline secure-email" data-contact="maroufkane" data-domain="gmail.com">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-            <polyline points="22,6 12,12 2,6" />
-          </svg>
-          <span class="email-text">Contact</span>
-        </a>
+      <div class="hero-grid">
+        <div class="hero-side hero-side-left">
+          <span>Étudiant · 2026</span>
+          <a class="hero-arrow" href="#about" aria-label="Découvrir mon parcours">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-portrait-wrap">
+          <img src="photo_me_in_laboratory.png" alt="Marouf Kane dans un laboratoire" class="hero-portrait" />
+        </div>
+
+        <div class="hero-side hero-side-right">
+          <p>Nutrition, sciences des aliments et innovation industrielle.</p>
+          <div class="hero-disciplines">
+            <a href="#skills">R&amp;D</a>
+            <a href="#skills">Génie des procédés</a>
+            <a href="#skills">Contrôle qualité</a>
+          </div>
+        </div>
       </div>
-      <div class="hero-meta reveal">
-        <span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
-            <circle cx="12" cy="10" r="3" />
-          </svg>
-          Orsay, 91400
-        </span>
-        <span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path
-              d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.06 6.06l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92V16.92z" />
-          </svg>
-          +33 6 25 05 68 40
-        </span>
-      </div>
-    </div>
-    <div class="hero-scroll-hint">
-      <span>Scroll</span>
-      <div class="scroll-line"></div>
     </div>
   </section>
 
