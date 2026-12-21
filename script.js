@@ -159,11 +159,14 @@ sections.forEach(s => navObs.observe(s));
 const hamburger = document.getElementById('hamburger');
 const navLinksEl = document.querySelector('.nav-links');
 hamburger.addEventListener('click', () => {
-  const open = navLinksEl.style.display === 'flex';
-  navLinksEl.style.display = open ? 'none' : 'flex';
+  const open = navLinksEl.classList.toggle('mobile-open');
+  hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
 });
 navLinksEl.addEventListener('click', e => {
-  if (e.target.tagName === 'A') navLinksEl.style.display = '';
+  if (e.target.tagName === 'A') {
+    navLinksEl.classList.remove('mobile-open');
+    hamburger.setAttribute('aria-expanded', 'false');
+  }
 });
 
 /* ── 9. Magnetic hover on buttons ── */
@@ -322,6 +325,13 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('#hero .reveal').forEach(el => {
     el.classList.remove('reveal');
   });
+
+  const loader = document.getElementById('site-loader');
+  const heroTitle = document.getElementById('hero-title');
+  setTimeout(() => {
+    if (loader) loader.classList.add('loaded');
+    if (heroTitle) heroTitle.classList.add('active');
+  }, 900);
 
   animateHeroEntrance();
   animateCounters();
