@@ -5,9 +5,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:;" />
-  <title>Marouf Kane – Étudiant en Sciences des Aliments</title>
+  <title>Marouf Kane | Ingénierie des produits et procédés alimentaires</title>
   <meta name="description"
-    content="E-portfolio de Marouf Kane, étudiant en Nutrition et Sciences des Aliments à AgroParisTech / Université Paris-Saclay." />
+    content="E-portfolio de Marouf Kane, étudiant en Master 2 Ingénierie des Produits et des Procédés à AgroParisTech / Université Paris-Saclay, en alternance chez Soredab (groupe Savencia)." />
+  <link rel="canonical" href="https://maroufkane.engineer/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://maroufkane.engineer/" />
+  <meta property="og:title" content="Marouf Kane | Ingénierie des produits et procédés alimentaires" />
+  <meta property="og:description" content="E-portfolio de Marouf Kane, étudiant en Master 2 Ingénierie des Produits et des Procédés à AgroParisTech / Université Paris-Saclay, en alternance chez Soredab (groupe Savencia)." />
+  <meta property="og:image" content="https://maroufkane.engineer/images/apercu.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -22,15 +33,16 @@
   <nav id="navbar">
     <div class="nav-inner">
       <a href="#hero" class="nav-logo">MK</a>
-      <ul class="nav-links">
+      <ul class="nav-links" id="nav-links">
         <li><a href="#about">À propos</a></li>
         <li><a href="#experience">Expériences</a></li>
+        <li><a href="#projects">Projets</a></li>
         <li><a href="#skills">Compétences</a></li>
         <li><a href="#education">Formation</a></li>
         <li><a href="#engagement">Engagement</a></li>
       </ul>
       <a href="#" class="btn-contact secure-email" data-contact="maroufkane" data-domain="gmail.com">Me contacter</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -46,8 +58,8 @@
         <span class="line accent">Kane</span>
       </h1>
       <p class="hero-subtitle reveal">
-        Étudiant en Nutrition &amp; Sciences des Aliments
-        <br />AgroParisTech · Université Paris-Saclay
+        Étudiant en M2 Ingénierie des Produits et des Procédés
+        <br />Apprenti chargé d'études en analyse sensorielle chez Soredab
       </p>
       <div class="hero-cta reveal">
         <a href="#experience" class="btn-primary">Voir mon parcours</a>
@@ -65,14 +77,7 @@
             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
             <circle cx="12" cy="10" r="3" />
           </svg>
-          Orsay, 91400
-        </span>
-        <span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path
-              d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.06 6.06l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92V16.92z" />
-          </svg>
-          +33 6 25 05 68 40
+          Île-de-France
         </span>
       </div>
     </div>
@@ -93,7 +98,9 @@
         <div class="about-text reveal">
           <p>
             Passionné par la <strong>transformation des produits alimentaires</strong> et le <strong>génie des
-              procédés</strong>, je poursuis un Master en Nutrition et Sciences des Aliments à AgroParisTech.
+              procédés</strong>, je suis en Master 2 Ingénierie des Produits et des Procédés à AgroParisTech, après un
+            Master 1 en Nutrition et Sciences des Aliments. J'effectue ce Master 2 en alternance chez Soredab
+            (groupe Savencia), en analyse sensorielle.
           </p>
           <p>
             Mon parcours couvre la R&D en nutraceutiques, l'optimisation de lignes de production industrielles et la
@@ -114,8 +121,35 @@
       </div>
       <div class="timeline">
 
-        <!-- Circul'Egg -->
+        <!-- Soredab -->
         <div class="timeline-item reveal" data-index="0">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="card-header">
+              <div>
+                <h3>Apprenti chargé d'études en analyse sensorielle</h3>
+                <p class="card-company">Soredab · Groupe Savencia</p>
+                <div class="card-meta-inline">
+                  <span class="card-date">Depuis nov. 2026</span>
+                  <span class="card-location">Alternance, Île-de-France</span>
+                </div>
+              </div>
+              <div class="card-logo">
+                <img src="logos/soredab.png" alt="Logo Soredab" loading="lazy" />
+              </div>
+            </div>
+            <ul class="card-list">
+              <li>Participation aux études d'analyse sensorielle</li>
+            </ul>
+            <div class="card-tags">
+              <span class="tag">Analyse sensorielle</span>
+              <span class="tag">Alternance</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Circul'Egg -->
+        <div class="timeline-item reveal" data-index="1">
           <div class="timeline-dot"></div>
           <div class="timeline-card">
             <div class="card-header">
@@ -128,7 +162,7 @@
                 </div>
               </div>
               <div class="card-logo">
-                <img src="logos/circul'egg/circulegg.png" alt="Logo Circul'Egg" loading="lazy" />
+                <img src="logos/circulegg.png" alt="Logo Circul'Egg" loading="lazy" />
               </div>
             </div>
             <ul class="card-list">
@@ -145,7 +179,7 @@
         </div>
 
         <!-- Grands Moulins -->
-        <div class="timeline-item reveal" data-index="1">
+        <div class="timeline-item reveal" data-index="2">
           <div class="timeline-dot"></div>
           <div class="timeline-card">
             <div class="card-header">
@@ -158,7 +192,7 @@
                 </div>
               </div>
               <div class="card-logo">
-                <img src="logos/Grands moulins de Dakar/grands moulins de dakar.jpg" alt="Logo Grands Moulins de Dakar"
+                <img src="logos/grands-moulins-dakar.jpg" alt="Logo Grands Moulins de Dakar"
                   loading="lazy" />
               </div>
             </div>
@@ -176,7 +210,7 @@
         </div>
 
         <!-- ICS -->
-        <div class="timeline-item reveal" data-index="2">
+        <div class="timeline-item reveal" data-index="3">
           <div class="timeline-dot"></div>
           <div class="timeline-card">
             <div class="card-header">
@@ -189,7 +223,7 @@
                 </div>
               </div>
               <div class="card-logo">
-                <img src="logos/Industries chimiques du senegal/Industries chimiques du sénégal.png" alt="Logo ICS"
+                <img src="logos/ics.png" alt="Logo ICS"
                   loading="lazy" />
               </div>
             </div>
@@ -206,7 +240,7 @@
         </div>
 
         <!-- Patisen -->
-        <div class="timeline-item reveal" data-index="3">
+        <div class="timeline-item reveal" data-index="4">
           <div class="timeline-dot"></div>
           <div class="timeline-card">
             <div class="card-header">
@@ -219,7 +253,7 @@
                 </div>
               </div>
               <div class="card-logo">
-                <img src="logos/Patisen/PATISEN-Candidature-Spontanée-Demande-de-Stage-ou-emploi.png" alt="Logo Patisen"
+                <img src="logos/patisen.png" alt="Logo Patisen"
                   loading="lazy" />
               </div>
             </div>
@@ -237,6 +271,37 @@
         </div>
 
       </div>
+    </div>
+  </section>
+
+  <!-- ── Projects ── -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Réalisations</span>
+        <h2>Projets</h2>
+      </div>
+      <article class="project-card reveal">
+        <div class="project-image">
+          <img src="images/gia-companion.webp" width="960" height="615" loading="lazy"
+            alt="Capture de GIA Companion : courbe de température et valeur F cumulée de 36,95 minutes" />
+        </div>
+        <div class="project-body">
+          <h3>GIA Companion</h3>
+          <p class="card-company">Calculateur de génie des procédés alimentaires</p>
+          <ul class="card-list">
+            <li>Valeur F cumulée à partir d'un relevé temps/température</li>
+            <li>Valeur F requise selon la valeur D et la charge microbienne</li>
+            <li>Bilan massique, Brix et coût d'une recette</li>
+          </ul>
+          <div class="card-tags">
+            <span class="tag">Traitement thermique</span>
+            <span class="tag">Angular</span>
+            <span class="tag">TypeScript</span>
+          </div>
+          <a class="project-link" href="https://github.com/maroufkane/gia-companion" target="_blank" rel="noopener">Voir le code sur GitHub</a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -381,13 +446,25 @@
       <div class="edu-grid">
 
         <div class="edu-card reveal">
+          <div class="edu-year">2026 – 2027</div>
+          <div class="edu-body">
+            <h3>Master 2 – Ingénierie des Produits et des Procédés</h3>
+            <p class="edu-institution">AgroParisTech · Université Paris-Saclay</p>
+            <p class="edu-note">En alternance chez Soredab (groupe Savencia)</p>
+          </div>
+          <div class="edu-logo">
+            <img src="logos/agroparistech.svg" alt="Logo AgroParisTech" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="edu-card reveal">
           <div class="edu-year">2025 – 2026</div>
           <div class="edu-body">
             <h3>Master 1 – Nutrition &amp; Sciences des Aliments</h3>
             <p class="edu-institution">AgroParisTech · Université Paris-Saclay</p>
           </div>
           <div class="edu-logo">
-            <img src="logos/Agroparistech/agroparistech.svg" alt="Logo AgroParisTech" loading="lazy" />
+            <img src="logos/agroparistech.svg" alt="Logo AgroParisTech" loading="lazy" />
           </div>
         </div>
 
@@ -398,7 +475,7 @@
             <p class="edu-institution">Polytech Diamniadio · Université Amadou Mahtar Mbow, Dakar</p>
           </div>
           <div class="edu-logo">
-            <img src="logos/polytech diamniadio/Polytech.png" alt="Logo Polytech Diamniadio" loading="lazy" />
+            <img src="logos/polytech-diamniadio.png" alt="Logo Polytech Diamniadio" loading="lazy" />
           </div>
         </div>
 
@@ -432,7 +509,7 @@
             <p>Promotion de l'alliance européenne EUGLOH et coordination d'événements étudiants inter-campus.</p>
           </div>
           <div class="engage-logo">
-            <img src="logos/eugloh/eugloh_logo.png" alt="Logo EUGLOH" loading="lazy" />
+            <img src="logos/eugloh.png" alt="Logo EUGLOH" loading="lazy" />
           </div>
         </div>
 
@@ -445,7 +522,7 @@
             <p>Accompagnement d'élèves de seconde dans leur orientation vers les sciences du vivant.</p>
           </div>
           <div class="engage-logo">
-            <img src="logos/cordées de la réussite/cordées de la réussite.png" alt="Logo Cordées de la Réussite"
+            <img src="logos/cordees-de-la-reussite.png" alt="Logo Cordées de la Réussite"
               loading="lazy" />
           </div>
         </div>
@@ -463,8 +540,6 @@
         <a href="#" class="btn-primary secure-email" data-contact="maroufkane" data-domain="gmail.com"><span class="email-text">Contacter l'auteur</span></a>
       </div>
       <div class="footer-links reveal">
-        <a href="tel:+33625056840">+33 6 25 05 68 40</a>
-        <span class="sep">·</span>
         <a href="https://www.linkedin.com/in/marouf-kane" target="_blank" rel="noopener"
           style="display:inline-flex;align-items:center;gap:5px;">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
@@ -474,7 +549,9 @@
           LinkedIn
         </a>
         <span class="sep">·</span>
-        <span>Orsay, 91400</span>
+        <a href="https://github.com/maroufkane" target="_blank" rel="noopener">GitHub</a>
+        <span class="sep">·</span>
+        <span>Île-de-France</span>
       </div>
       <p class="footer-copy">© 2026 Marouf Kane · Tous droits réservés</p>
     </div>
