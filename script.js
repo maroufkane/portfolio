@@ -158,12 +158,13 @@ sections.forEach(s => navObs.observe(s));
 /* ── 8. Hamburger (mobile) ── */
 const hamburger = document.getElementById('hamburger');
 const navLinksEl = document.querySelector('.nav-links');
-hamburger.addEventListener('click', () => {
-  const open = navLinksEl.style.display === 'flex';
-  navLinksEl.style.display = open ? 'none' : 'flex';
-});
+function setMenu(open) {
+  navLinksEl.classList.toggle('open', open);
+  hamburger.setAttribute('aria-expanded', String(open));
+}
+hamburger.addEventListener('click', () => setMenu(!navLinksEl.classList.contains('open')));
 navLinksEl.addEventListener('click', e => {
-  if (e.target.tagName === 'A') navLinksEl.style.display = '';
+  if (e.target.tagName === 'A') setMenu(false);
 });
 
 /* ── 9. Magnetic hover on buttons ── */
