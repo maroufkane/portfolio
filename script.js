@@ -300,8 +300,16 @@ function initSecureEmails() {
     const user = link.getAttribute('data-contact');
     const domain = link.getAttribute('data-domain');
     if (!user || !domain) return;
+
+    const normalizedUser = user.trim().toLowerCase();
+    const normalizedDomain = domain.trim().toLowerCase();
+
+    // Strict allowlist validation for email parts from DOM attributes
+    const userOk = /^[a-z0-9._%+-]+$/.test(normalizedUser);
+    const domainOk = /^[a-z0-9.-]+\.[a-z]{2,}$/.test(normalizedDomain);
+    if (!userOk || !domainOk) return;
     
-    const realEmail = user + '@' + domain;
+    const realEmail = normalizedUser + '@' + normalizedDomain;
     
     // Fill the visual text
     const textSpan = link.querySelector('.email-text');
@@ -310,7 +318,7 @@ function initSecureEmails() {
     // Manage click directly for 100% mobile/desktop reliability
     link.addEventListener('click', (e) => {
       e.preventDefault();
-      window.location.href = 'mailto:' + realEmail;
+      window.location.href = 'mailto:' + encodeURIComponent(realEmail);
     });
   });
 }
